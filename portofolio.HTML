@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>johan Portofolio</title>
+    <script src="https://kit.fontawesome.com/0606fd8c9a.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="main.css" />
+</head>
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-text">
+                <p>This Is My Portfolio</p>
+                <h1>Hi, Im  <span>Johan Rizky S.</span></h1>
+                <p>Electrical Engineering</p>
+            </div>
+        </div>
+    </div>
+<!-- --------about-------- -->
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="https://www.ruparupa.com/blog/wp-content/uploads/2023/05/sergey-semin-I9cHfDYLT3E-unsplash.jpg"/>
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p> I am a newbie's in the Front-End Development world with a high motivation to learn and grow. I have started my journey with basic skills in HTML, and CSS. All my skills come from my hobby and curiosity about web development. I hope, I can develop my talent further.</p>
+
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab ('skills')">skills</p>
+                        <p class="tab-links" onclick="opentab ('experience')">experience</p>
+                        <p class="tab-links" onclick="opentab ('education')">education</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>Soft Skill</span><br>Discipline | Teamwork | Hardwork | communication | adaptation</li>
+                            <li><span>Hard Skill</span><br>HTML (Beginner)
+                                <p>CSS (Beginner)</p>
+                                <p>CANVA (Expert)</p> 
+                               <P>MS. WORD (Good)</P>
+                                <p>CX Progamer (Good)</p>
+                                <p>CAPCUT (Beginner)</p>
+                                <p>EAGLE (Good)</p>
+                                </li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="experience">
+                        <ul>
+                            <li><span>Project School SMKN 01 SEMARANG </span><br>Practice PLC circuits (counter and timer)
+                                <p>Make a smart door lock with arduino UNO and keypad</p>
+                               <p>Make a printed circuit board</p></li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>Juli 2023 - Juni 2025 </span><br>SMKN 01 Semarang <p>Jurusan Elektronika Industri</p></li>
+                            <li><span>Juli 2020 - Mei 2023 </span><br>SMPN 25 Semarang</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+<!-- ------------contact------------ -->
+<div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1>contact Me</h1>
+                <p><i class="fa-solid fa-paper-plane"></i>rizkyj822@gmail.com</p>
+                <p><i class="fa-solid fa-square-phone"></i>081229202628</p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/profile.php?id=61555356256099&mibextid=ZbWKwL">
+            <i class="fa-brands fa-facebook"></i>
+        </a>
+                    <a href="https://www.tiktok.com/@yokouci?is_from_webapp=1&sender_device=pc">
+            <i class="fa-brands fa-tiktok"></i>
+        </a>
+                    <a href="https://www.instagram.com/kyowwl?igsh=MWJ1dG5iOGZ6eWc0 ">
+            <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="https://pin.it/2UcSidv5t">
+            <i class="fa-brands fa-pinterest"></i>
+            </a>
+                </div>
+            </div>
+            <div class="contact-right">
+                <form>
+                    <input type="text" name="Name" placeholder="Name" required>
+                    <input type="email" name="Email" placeholder="Email" required>
+                    <textarea name="Message" rows="6" placeholder="Massage"></textarea>
+                    <button type="submit" class="btn btn2">submit</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+<script>
+
+var tablinks = document.getElementsByClassName("tab-links");
+var tabcontents = document.getElementsByClassName("tab-contents");
+
+function opentab(tabname){
+    for(tablink of tablinks) {
+        tablink.classList.remove("active-link");
+    }
+    for(tabcontent of tabcontents) {
+        tabcontent.classList.remove("active-tab");
+    }
+    event.currentTarget.classList.add("active-link");
+    document.getElementById(tabname).classList.add("active-tab")
+}
+
+</script>
+</body>
+</html>
